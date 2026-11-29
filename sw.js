@@ -1,4 +1,4 @@
-const CACHE='mi-economia-v4.8';
+const CACHE='mi-economia-v4.9';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./logo.svg'];
 // El lector PDF se guarda en una caché propia que no se borra al actualizar la app.
 const PDF_CACHE='pdfjs-3.11.174';

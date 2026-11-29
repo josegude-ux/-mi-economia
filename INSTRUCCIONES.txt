@@ -1,10 +1,20 @@
-Mi Economía 4.8
+Mi Economía 4.9
 
 1. Antes de actualizar, exporta una copia JSON en Ajustes (versión 4.7).
-2. Publica la versión 4.8 en GitHub Pages. Archivos: index.html, sw.js, manifest.webmanifest, version.json, icon-192.png, icon-512.png, apple-touch-icon.png, logo.svg.
-3. Abre la app y acepta la actualización. Comprueba que Ajustes indica 4.8.
+2. Publica la versión 4.9 en GitHub Pages. Archivos: index.html, sw.js, manifest.webmanifest, version.json, icon-192.png, icon-512.png, apple-touch-icon.png, logo.svg.
+3. Abre la app y acepta la actualización. Comprueba que Ajustes indica 4.9.
 4. Con conexión, abre la pestaña Tickets una vez: el lector PDF queda guardado para usarlo sin conexión.
 5. Exporta una copia nueva: desde la 4.8 la copia JSON incluye también las confirmaciones de formato de Productos.
+
+Novedades 4.9
+- Nuevo tipo «Ingreso» con línea de ingresos del mes y balance.
+- Ajustes › Importar del banco: lee extractos de Revolut en Excel (.xlsx) o CSV directamente en el móvil.
+  · Gastos, ingresos y devoluciones según el signo; comisiones incluidas.
+  · Omite pendientes, rechazados y otras divisas; desmarca recargas, cambios de divisa y huchas.
+  · Desmarca compras que parecen ya registradas con ticket (mismo importe ±1 día).
+  · Propone categorías y recuerda tus correcciones por comercio.
+  · Reimportar el mismo periodo no duplica movimientos; lo descartado no vuelve a proponerse.
+- La copia JSON incluye las reglas de categorías y los movimientos descartados.
 
 Novedades 4.8
 - La copia JSON guarda y restaura las confirmaciones de «mismo producto y formato».
