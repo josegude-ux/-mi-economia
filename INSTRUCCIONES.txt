@@ -1,9 +1,23 @@
-Mi Economía 4.7
+Mi Economía 4.8
 
-1. Exporta copia JSON en Ajustes.
-2. Descomprime el ZIP y sube los cinco archivos a GitHub Pages.
-3. Comprueba la versión 4.7 en Ajustes.
-4. En Productos > Evolución y ahorro, pulsa Subidas y luego Ver compras originales.
-5. Comprueba especialmente Pechuga familiar: el aviso señala comparaciones de registros con la misma fecha.
+1. Antes de actualizar, exporta una copia JSON en Ajustes (versión 4.7).
+2. Publica la versión 4.8 en GitHub Pages. Archivos: index.html, sw.js, manifest.webmanifest, version.json, icon-192.png, icon-512.png, apple-touch-icon.png, logo.svg.
+3. Abre la app y acepta la actualización. Comprueba que Ajustes indica 4.8.
+4. Con conexión, abre la pestaña Tickets una vez: el lector PDF queda guardado para usarlo sin conexión.
+5. Exporta una copia nueva: desde la 4.8 la copia JSON incluye también las confirmaciones de formato de Productos.
 
-No se ha modificado el esquema IndexedDB ni las claves de confirmación de formatos. No desinstales la aplicación ni borres sus datos.
+Novedades 4.8
+- La copia JSON guarda y restaura las confirmaciones de «mismo producto y formato».
+- La pestaña Productos ya no se ralentiza tras guardar o editar varios movimientos.
+- «Ver foto» abre la imagen dentro de la app. Las fotos nuevas se comprimen (de ~4 MB a ~0,3–0,9 MB).
+- El lector PDF funciona sin conexión después del primer uso.
+- El campo Fecha ya no se sale de la tarjeta.
+- No se puede cambiar el importe de un ticket importado si deja de cuadrar con sus productos.
+- Icono propio de la app, iconos nuevos en la barra inferior y formulario de gasto más corto («Más detalles»).
+- Exportar copia/CSV abre el menú Compartir del iPhone (Archivos, iCloud, WhatsApp…).
+
+No se ha modificado el esquema IndexedDB ni las claves de confirmación de formatos. No desinstales la aplicación ni borres sus datos: en iPhone, quitarla de la pantalla de inicio borra sus datos. El icono nuevo solo aparece en instalaciones nuevas; no es necesario reinstalar.
+
+Estética 4.8
+- Logo nuevo «€ que brota» (logo.svg) en el icono y en la cabecera.
+- Paleta esmeralda más viva; el presupuesto restante se pone en rojo si se supera.
