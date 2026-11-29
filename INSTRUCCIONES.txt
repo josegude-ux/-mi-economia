@@ -1,7 +1,7 @@
 Mi Economía 4.8
 
 1. Antes de actualizar, exporta una copia JSON en Ajustes (versión 4.7).
-2. Publica la versión 4.8 en GitHub Pages. Archivos: index.html, sw.js, manifest.webmanifest, version.json, icon-192.png, icon-512.png, apple-touch-icon.png.
+2. Publica la versión 4.8 en GitHub Pages. Archivos: index.html, sw.js, manifest.webmanifest, version.json, icon-192.png, icon-512.png, apple-touch-icon.png, logo.svg.
 3. Abre la app y acepta la actualización. Comprueba que Ajustes indica 4.8.
 4. Con conexión, abre la pestaña Tickets una vez: el lector PDF queda guardado para usarlo sin conexión.
 5. Exporta una copia nueva: desde la 4.8 la copia JSON incluye también las confirmaciones de formato de Productos.
@@ -17,3 +17,7 @@ Novedades 4.8
 - Exportar copia/CSV abre el menú Compartir del iPhone (Archivos, iCloud, WhatsApp…).
 
 No se ha modificado el esquema IndexedDB ni las claves de confirmación de formatos. No desinstales la aplicación ni borres sus datos: en iPhone, quitarla de la pantalla de inicio borra sus datos. El icono nuevo solo aparece en instalaciones nuevas; no es necesario reinstalar.
+
+Estética 4.8
+- Logo nuevo «€ que brota» (logo.svg) en el icono y en la cabecera.
+- Paleta esmeralda más viva; el presupuesto restante se pone en rojo si se supera.
